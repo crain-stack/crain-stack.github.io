@@ -21,7 +21,7 @@ var init = function (window) {
         
         // TODO 1 : Declare and initialize our variables
 
-var circles = []
+var circles = [];
 
 
         // TODO 2 : Create a function that draws a circle 
@@ -36,11 +36,7 @@ circles.push(circle);
 
 
         // TODO 3 : Call the drawCircle() function
-drawCircle();
-drawCircle();
-drawCircle();
-drawCircle();
-drawCircle();
+
 
 
 
@@ -62,30 +58,23 @@ for (var i = 0; i < 50; i++) {
         and check to see if it has drifted off the screen.         
         */
         function update() {
-            // TODO 4 : Update the position of each circle using physikz.updatePosition()
-/*physikz.updatePosition(circles[0]);
-physikz.updatePosition(circles[1]);
-physikz.updatePosition(circles[2]);
-physikz.updatePosition(circles[3]);
-physikz.updatePosition(circles[4]);
+            // TODO 4 : Update the position of each circle using 
+
             
             // TODO 5 : Call game.checkCirclePosition() on your circles
            
-            game.checkCirclePosition(circles[0]);
-game.checkCirclePosition(circles[1]);
-game.checkCirclePosition(circles[2]);
-game.checkCirclePosition(circles[3]);
-game.checkCirclePosition(circles[4]);
-*/
+            
 
 
             // TODO 8 / TODO 9 : Iterate over the array
-           for (var i = 0; i < circles.length; i++)
+           for (var i = 0; i < circles.length; i++) {
+
+           
             physikz.updatePosition(circles[i]);
 
            game.checkCirclePosition(circles[i]);
         }
-    
+        }
         /* 
         This Function should check the position of a circle that is passed to the 
         Function. If that circle drifts off the screen, this Function should move
@@ -99,7 +88,7 @@ game.checkCirclePosition(circles[4]);
             }
             
             // TODO 6 : YOUR CODE STARTS HERE //////////////////////
-            else if (circle.x < 0) {
+             if (circle.x < 0) {
                 circle.x = canvas.width;
             }
             
@@ -108,7 +97,7 @@ if (circle.y > canvas.height) {
 circle.y = 0;
 }
 
-else if (circle.y < 0) {
+ if (circle.y < 0) {
 circle.y = canvas.height;
 }
             
@@ -127,7 +116,7 @@ circle.y = canvas.height;
         game.update = update;
         
         app.addUpdateable(window.opspark.game);
-    }
+    
 };
 
 // DO NOT REMOVE THIS CODE //////////////////////////////////////////////////////
@@ -136,3 +125,4 @@ if((typeof process !== 'undefined') &&
     // here, export any references you need for tests //
     module.exports = init;
 }
+    };
