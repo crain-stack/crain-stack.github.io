@@ -26,11 +26,11 @@ var circles = [];
 
         // TODO 2 : Create a function that draws a circle 
         function drawCircle() {
-
-            var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
-physikz.addRandomVelocity(circle, canvas, 5, 5);
-view.addChild(circle);
-circles.push(circle);
+var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
+      physikz.addRandomVelocity(circle, canvas, 5, 5);
+      view.addChild(circle);
+      circles.push(circle);
+            
 
         }
 
@@ -92,14 +92,15 @@ for (var i = 0; i < 50; i++) {
                 circle.x = canvas.width;
             }
             
+if (circle.y < 0) {
+circle.y = canvas.height;
+}
 
 if (circle.y > canvas.height) {
 circle.y = 0;
 }
 
- if (circle.y < 0) {
-circle.y = canvas.height;
-}
+ 
             
             // YOUR TODO 6 CODE ENDS HERE //////////////////////////
         }
